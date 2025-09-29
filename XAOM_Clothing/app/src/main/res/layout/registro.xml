@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradiente"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/logo"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="@string/logo" />
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/helloTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello!"
+            android:textColor="#FFFFFF"
+            android:textSize="35sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Subtítulo -->
+        <TextView
+            android:id="@+id/signupText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign Up"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Campo Usuario -->
+        <EditText
+            android:id="@+id/usernameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="User"
+            android:backgroundTint="#FFFFFF"
+            android:inputType="text"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Campo Email -->
+        <EditText
+            android:id="@+id/emailInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:backgroundTint="#FFFFFF"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Campo Teléfono -->
+        <EditText
+            android:id="@+id/phoneInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="NumberPhone"
+            android:backgroundTint="#FFFFFF"
+            android:inputType="phone"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Campo Contraseña -->
+        <EditText
+            android:id="@+id/passwordInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:backgroundTint="#FFFFFF"
+            android:inputType="textPassword"
+            android:layout_marginBottom="12dp" />
+
+        <!-- CheckBox -->
+        <CheckBox
+            android:id="@+id/privacyPolicyCheck"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="By continuing you accept our Privacy Policy"
+            android:textSize="12sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Botón principal -->
+        <Button
+            android:id="@+id/signUpButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sign Up"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#000"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Línea divisoria -->
+        <TextView
+            android:id="@+id/orText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OR"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Botones de redes sociales -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/appleLogin"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/apple_logo"
+                android:contentDescription="Sign in with Apple"
+                android:layout_marginEnd="16dp" />
+
+            <ImageView
+                android:id="@+id/facebookLogin"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/facebook_logo"
+                android:contentDescription="Sign in with Facebook"
+                android:layout_marginEnd="16dp" />
+
+            <ImageView
+                android:id="@+id/googleLogin"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/google_logo"
+                android:contentDescription="Sign in with Google" />
+        </LinearLayout>
+
+        <!-- Link para iniciar sesión -->
+        <TextView
+            android:id="@+id/signInText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Sign In"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>

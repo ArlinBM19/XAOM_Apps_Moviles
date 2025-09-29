@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradiente"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <!-- Barra superior -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="34dp">
+
+            <!-- Logo -->
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:src="@drawable/logo"
+                android:scaleType="centerCrop"
+                android:layout_alignParentStart="true"/>
+
+            <!-- Iconos -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_alignParentEnd="true">
+
+                <ImageView
+                    android:id="@+id/icon_search"
+                    android:layout_width="28dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_search"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="12dp"
+                    />
+
+                <ImageView
+                    android:id="@+id/ic_person"
+                    android:layout_width="32dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_person"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="12dp"
+                    />
+
+
+                <ImageView
+                    android:id="@+id/ic_shopping_bag"
+                    android:layout_width="32dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_shopping_bag"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="12dp"
+                    />
+
+                <ImageView
+                    android:id="@+id/ic_menu"
+                    android:layout_width="22dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_menu"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginTop="12dp"
+                    />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <!-- Categorías principales con subcategorías -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- HOMBRE -->
+
+            <TextView
+                android:id="@+id/text_hombre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="HOMBRE"
+                android:textColor= "#000000"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                tools:ignore="ExtraText" />
+
+            <LinearLayout
+                android:id="@+id/hombre_categories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Botón con flecha desplegable -->
+                <LinearLayout
+                    android:id="@+id/btn_hombre_novedades"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/rounded_button"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="Novedades"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:layout_weight="1"/>
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ic_arrow_down"/>
+                </LinearLayout>
+
+                <!-- Subcategorías (ocultas inicialmente) -->
+                <LinearLayout
+                    android:id="@+id/sub_hombre_novedades"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:paddingStart="24dp"
+                    android:layout_marginBottom="8dp">
+
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Novedades Temporada"
+                        android:background="@drawable/rounded_sub_button"
+                        android:layout_marginBottom="4dp"/>
+
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Rebajas"
+                        android:background="@drawable/rounded_sub_button"
+                        android:layout_marginBottom="4dp"/>
+                </LinearLayout>
+
+                <!-- Otros botones Hombre -->
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/rounded_button"
+                    android:text="Camisas"
+                    android:textColor="#FFFFFF" />
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Playeras"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/rounded_button"
+                    android:layout_marginBottom="8dp"/>
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Pantalones"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/rounded_button"/>
+            </LinearLayout>
+
+            <!-- MUJER -->
+            <TextView
+                android:id="@+id/text_mujer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MUJER"
+                android:textColor= "#000000"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:id="@+id/mujer_categories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Botón con flecha desplegable -->
+                <LinearLayout
+                    android:id="@+id/btn_mujer_novedades"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:background="@drawable/rounded_button"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="299dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Novedades"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/ic_arrow_down"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/sub_mujer_novedades"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:paddingStart="24dp"
+                    android:layout_marginBottom="8dp">
+
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Novedades Temporada"
+                        android:background="@drawable/rounded_sub_button"
+                        android:layout_marginBottom="4dp"/>
+
+                    <Button
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:text="Rebajas"
+                        android:background="@drawable/rounded_sub_button"
+                        android:layout_marginBottom="4dp"/>
+                </LinearLayout>
+
+                <!-- Otros botones Mujer -->
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Camisas"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/rounded_button"
+                    android:layout_marginBottom="8dp"/>
+
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Playeras"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/rounded_button"
+                    android:layout_marginBottom="8dp"/>
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Pantalones"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/rounded_button"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
