@@ -12,6 +12,7 @@
         <!-- Top Bar: Logo + Icons -->
 
         <!-- Categorías -->
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -75,101 +76,19 @@
             </LinearLayout>
         </LinearLayout>
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center"
-            android:layout_marginBottom="16dp"
-            android:weightSum="4">
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:gravity="center"
-                android:layout_weight="1">
-
-                <ImageView
-                    android:id="@+id/categoryIcon"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/ic_category"
-                    android:contentDescription="Categories" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Categories"
-                    android:textColor="#FFFFFF"
-                    android:textSize="14sp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:gravity="center"
-                android:layout_weight="1">
-
-                <ImageView
-                    android:id="@+id/menIcon"
-                    android:layout_width="35dp"
-                    android:layout_height="35dp"
-                    android:contentDescription="Men"
-                    android:src="@drawable/ic_men" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Men"
-                    android:textColor="#FFFFFF"
-                    android:textSize="14sp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:gravity="center"
-                android:layout_weight="1">
-
-                <ImageView
-                    android:id="@+id/womenIcon"
-                    android:layout_width="35dp"
-                    android:layout_height="35dp"
-                    android:src="@drawable/ic_women"
-                    android:contentDescription="Women" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Women"
-                    android:textColor="#FFFFFF"
-                    android:textSize="14sp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:gravity="center"
-                android:layout_weight="1">
-
-            </LinearLayout>
-        </LinearLayout>
-
         <!-- Imagen grande recomendada -->
+
+        <!-- Cuadrícula de imágenes (2 columnas) -->
+
         <ImageView
             android:id="@+id/mainImage"
             android:layout_width="match_parent"
             android:layout_height="180dp"
             android:layout_marginBottom="12dp"
+            android:contentDescription="Main recommendation"
             android:scaleType="centerCrop"
-            android:src="@drawable/img_main_placeholder"
-            android:contentDescription="Main recommendation" />
+            android:src="@drawable/img_main_placeholder" />
 
-        <!-- Cuadrícula de imágenes (2 columnas) -->
         <GridLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -183,7 +102,6 @@
                 android:layout_height="150dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/img_placeholder"
                 android:contentDescription="Recommendation 1" />
 
             <ImageView
@@ -191,7 +109,6 @@
                 android:layout_height="150dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/img_placeholder"
                 android:contentDescription="Recommendation 2" />
 
             <ImageView
@@ -199,7 +116,6 @@
                 android:layout_height="150dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/img_placeholder"
                 android:contentDescription="Recommendation 3" />
 
             <ImageView
@@ -207,7 +123,6 @@
                 android:layout_height="150dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/img_placeholder"
                 android:contentDescription="Recommendation 4" />
 
             <ImageView
@@ -215,7 +130,6 @@
                 android:layout_height="150dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/img_placeholder"
                 android:contentDescription="Recommendation 5" />
 
             <ImageView
@@ -223,7 +137,6 @@
                 android:layout_height="150dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/img_placeholder"
                 android:contentDescription="Recommendation 6" />
         </GridLayout>
 
